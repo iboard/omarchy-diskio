@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.iboard.diskio",
+  "name": "Disk IO",
+  "version": "1.0.0",
+  "author": "iboard",
+  "license": "MIT",
+  "repository": "https://github.com/iboard/omarchy-diskio",
+  "homepage": "https://github.com/iboard/omarchy-diskio",
+  "description": "A desktop card with read/write throughput, IOPS and utilisation per disk, read from /proc/diskstats.",
+  "kinds": ["service"],
+  "entryPoints": { "service": "DiskIo.qml" }
+}
