@@ -19,14 +19,6 @@ follow the active Omarchy theme.
 omarchy plugin add https://github.com/iboard/omarchy-diskio --enable
 ```
 
-or by hand:
-
-```bash
-git clone https://github.com/iboard/omarchy-diskio \
-  ~/.config/omarchy/plugins/io.github.iboard.diskio
-omarchy plugin enable io.github.iboard.diskio
-```
-
 Requires Omarchy 4.5 or newer (Quickshell based shell). No other dependencies.
 
 ## Usage
